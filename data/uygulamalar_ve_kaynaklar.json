@@ -1,0 +1,32 @@
+[
+  {
+    "name": "KADES (Kadın Acil Destek Uygulaması)",
+    "description": "KADES (Kadın Acil Destek), Emniyet Genel Müdürlüğü tarafından geliştirilen resmi bir mobil uygulamadır. Kadınların tek bir tuşa basarak anında acil yardım çağırabilmesini sağlar. Uygulama, kullanıcının konumunu otomatik olarak en yakın polis birimine iletir ve yardım gönderilmesini sağlar. Google Play ve App Store'dan ücretsiz indirilebilir.",
+    "features": [
+      "Tek tuşla acil çağrı yapabilme",
+      "Otomatik konum bildirimi (GPS ile)",
+      "En yakın polis birimine anlık bildirim",
+      "Önceden kayıtlı yakınlara da bildirim gönderme",
+      "Sesli veya sessiz alarm seçeneği"
+    ],
+    "developer": "T.C. İçişleri Bakanlığı - Emniyet Genel Müdürlüğü",
+    "download": "Google Play Store ve Apple App Store'dan 'KADES' aratılarak indirilebilir",
+    "source": "Emniyet Genel Müdürlüğü resmi uygulaması"
+  },
+  {
+    "name": "ALO 183 - Aile, Çalışma ve Sosyal Hizmetler İletişim Hattı",
+    "description": "7/24 hizmet veren ücretsiz destek hattı. Kadına yönelik şiddet, çocuk istismarı ve sosyal hizmetler konularında danışmanlık sağlar.",
+    "phone": "183",
+    "source": "T.C. Aile ve Sosyal Hizmetler Bakanlığı"
+  },
+  {
+    "name": "6284 Sayılı Kanun (Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun)",
+    "description": "Kadınları, çocukları ve aile bireylerini şiddetten korumaya yönelik temel yasal düzenlemedir. Bu kanun kapsamında mahkeme veya savcılık aracılığıyla şu tedbirler talep edilebilir: uzaklaştırma kararı, yaklaşma yasağı, iletişim yasağı, koruyucu tedbir kararı. Başvuru için en yakın aile mahkemesine, savcılığa, sosyal hizmetler birimine veya polis/jandarma karakoluna gidilebilir.",
+    "source": "T.C. Resmi Gazete"
+  },
+  {
+    "name": "ŞÖNİM (Şiddet Önleme ve İzleme Merkezi)",
+    "description": "Aile ve Sosyal Hizmetler İl Müdürlükleri bünyesinde faaliyet gösteren, şiddet mağdurlarına ücretsiz destek veren resmi devlet kurumlarıdır. 7/24 hizmet verirler. Sunulan hizmetler: acil barınma, psikolojik destek, hukuki danışmanlık, sosyal yardım, güvenlik planlaması.",
+    "source": "T.C. Aile ve Sosyal Hizmetler Bakanlığı"
+  }
+]

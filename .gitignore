@@ -1,0 +1,26 @@
+# API anahtarları - KESİNLİKLE commit etme
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# HuggingFace model cache
+model_offload/
+models/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

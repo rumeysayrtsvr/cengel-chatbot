@@ -1,0 +1,834 @@
+{
+  "Adana": [
+    {
+      "organization": "Adana Kadın Dayanışma Merkezi ve Sığınma Evi Derneği (AKDAM)",
+      "phone": [
+        "(0322) 453 53 50"
+      ],
+      "email": "akdam.adana@yahoo.com",
+      "website": ""
+    }
+  ],
+  "Ankara": [
+    {
+      "organization": "Ankara Barosu Alo Gelincik Hattı",
+      "phone": [
+        "(0312) 444 43 06"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Ankara Engelli Kadın Derneği (EN-KAD)",
+      "phone": [
+        "(0312) 362 31 50"
+      ],
+      "email": "engellikadindernegi@gmail.com",
+      "website": ""
+    },
+    {
+      "organization": "Kadın Dayanışma Vakfı",
+      "phone": [
+        "(0312) 430 40 05",
+        "(0312) 432 07 82"
+      ],
+      "email": "kadindv@yahoo.com.tr",
+      "website": "www.kadindayanismavakfi.org.tr"
+    },
+    {
+      "organization": "Yenimahalle Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0312) 332 08 71",
+        "(0312) 335 22 96"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Çankaya Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0312) 458 89 00"
+      ],
+      "email": "",
+      "website": ""
+    }
+  ],
+  "Antalya": [
+    {
+      "organization": "Antalya Kadın Danışmanlık Merkezi ve Dayanışma Derneği",
+      "phone": [
+        "(0242) 248 07 66"
+      ],
+      "email": "antalyakadinmerkezi@gmail.com",
+      "website": "www.antalyakadindanismadernegi.org"
+    },
+    {
+      "organization": "Antalya Kent Konseyi Kadın Meclisi",
+      "phone": [
+        "(0242) 243 69 92"
+      ],
+      "email": "info@antalyakentkonseyi.org.tr",
+      "website": ""
+    }
+  ],
+  "Aydın": [
+    {
+      "organization": "Kuşadası Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0256) 614 58 42"
+      ],
+      "email": "",
+      "website": ""
+    }
+  ],
+  "Balıkesir": [
+    {
+      "organization": "Ayvalık Belediyesi Kadın Danışmanlık Evi",
+      "phone": [
+        "(0533) 712 01 42"
+      ],
+      "email": "",
+      "website": ""
+    }
+  ],
+  "Bursa": [
+    {
+      "organization": "Bursa Büyükşehir Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0224) 716 31 96"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Nilüfer Belediyesi Konak Kadın Dayanışma Merkezi",
+      "phone": [
+        "(0224) 452 82 13"
+      ],
+      "email": "nilufer@nilufer.bel.tr",
+      "website": ""
+    },
+    {
+      "organization": "Nilüfer Belediyesi Görükle Kadın Dayanışma Merkezi",
+      "phone": [
+        "(0224) 483 71 15"
+      ],
+      "email": "nilufer@nilufer.bel.tr",
+      "website": ""
+    },
+    {
+      "organization": "Mor Salkım Kadın Dayanışma Derneği",
+      "phone": [
+        "(0531) 033 88 44"
+      ],
+      "email": "morsalkimdernegi@hotmail.com",
+      "website": ""
+    }
+  ],
+  "Çanakkale": [
+    {
+      "organization": "Çanakkale Kadın El Emeğini Değerlendirme Derneği-Danışmanlık Merkezi (ELDER)",
+      "phone": [
+        "(0286) 217 06 03"
+      ],
+      "email": "elderkadinmerkezi@gmail.com",
+      "website": ""
+    }
+  ],
+  "Çankırı": [
+    {
+      "organization": "Çankırı Kadın Danışmanlık ve Dayanışma Derneği",
+      "phone": [],
+      "email": "iletisim@kadindayanisma.org",
+      "website": ""
+    }
+  ],
+  "Diyarbakır": [
+    {
+      "organization": "Diyarbakır Bağlar Belediyesi Kardelen Kadın Evi",
+      "phone": [
+        "(0412) 251 93 00"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Diyarbakır Büyükşehir Belediyesi Acil Destek Hattı",
+      "phone": [
+        "(0412) 444 79 49"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Diyarbakır Büyükşehir Belediyesi Kadın Sorunları Araştırma ve Uygulama Merkezi (DİKASUM)",
+      "phone": [
+        "(0412) 226 22 98",
+        "(0412) 229 48 80"
+      ],
+      "email": "dikasum@hotmail.com",
+      "website": ""
+    },
+    {
+      "organization": "KAMER Vakfı",
+      "phone": [
+        "(0412) 228 10 53",
+        "(0530) 664 44 10"
+      ],
+      "email": "d.kamervakfi@gmail.com",
+      "website": "www.kamer.org.tr"
+    },
+    {
+      "organization": "Rosa Kadın Derneği",
+      "phone": [
+        "(0552) 466 86 21"
+      ],
+      "email": "rosakadindernegi@gmail.com",
+      "website": ""
+    }
+  ],
+  "Edirne": [
+    {
+      "organization": "Edirne Kadın Merkezi Danışmanlık Derneği (EKAMEDER)",
+      "phone": [],
+      "email": "ekameder@hotmail.com",
+      "website": ""
+    }
+  ],
+  "Hatay": [
+    {
+      "organization": "Mor Dayanışma Kadın Derneği",
+      "phone": [
+        "(0539) 390 29 96"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Defne Kadın Emeği Derneği",
+      "phone": [
+        "(0539) 342 03 17"
+      ],
+      "email": "hulyakavuk@hotmail.com",
+      "website": ""
+    },
+    {
+      "organization": "Samandağ Kadın Emeği Derneği",
+      "phone": [
+        "(0538) 581 44 65"
+      ],
+      "email": "sevgikurtdere@hotmail.com",
+      "website": ""
+    }
+  ],
+  "İstanbul": [
+    {
+      "organization": "İstanbul Büyükşehir Belediyesi Kadın ve Aile Hizmetleri Müdürlüğü İlk Kabul Birimi",
+      "phone": [
+        "(0212) 449 93 24"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Ataşehir Belediyesi",
+      "phone": [
+        "(0216) 570 50 00"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Avcılar Belediyesi Gülsevin Buket Değirmenci Kadın ve Aile Danışmanlık Merkezi",
+      "phone": [
+        "444 69 89"
+      ],
+      "email": "kadinveaile@avcilar.bel.tr",
+      "website": ""
+    },
+    {
+      "organization": "Bakırköy Belediyesi Özgécan Kadın Danışmanlık Evi",
+      "phone": [
+        "(0212) 466 39 39"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Beşiktaş Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0212) 319 42 42"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Beylikdüzü Belediyesi Kadın Dayanışma Merkezi",
+      "phone": [
+        "444 09 39"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Kadıköy Belediyesi",
+      "phone": [
+        "(0216) 542 50 00"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Kadıköy Belediyesi Alo Kadına Şiddet Hattı",
+      "phone": [
+        "(0216) 349 9 349"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Kadıköy Belediyesi Rasimpaşa Sosyal Hizmet Merkezi",
+      "phone": [
+        "(0530) 153 16 15",
+        "(0216) 349 11 89"
+      ],
+      "email": "sosyalservis@kadikoy.bel.tr",
+      "website": ""
+    },
+    {
+      "organization": "Kağıthane Belediyesi",
+      "phone": [
+        "(0212) 321 40 40"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Kartal Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0216) 280 64 06"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Küçükçekmece Belediyesi Kadın Danışmanlık ve Sığınma Evi",
+      "phone": [
+        "(0212) 411 08 35"
+      ],
+      "email": "sosyalyardim@kucukcekmece.bel.tr",
+      "website": ""
+    },
+    {
+      "organization": "Şişli Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0212) 708 89 90",
+        "(0549) 803 81 89"
+      ],
+      "email": "kadindanisma@sisli.bel.tr",
+      "website": ""
+    },
+    {
+      "organization": "Üsküdar Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0216) 531 30 00"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Ümraniye Belediyesi",
+      "phone": [
+        "(0216) 443 56 00"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Pendik Belediyesi",
+      "phone": [
+        "441 81 81"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Başak Kültür ve Sanat Vakfı",
+      "phone": [
+        "(0216) 420 49 68"
+      ],
+      "email": "basaksanat@gmail.com",
+      "website": ""
+    },
+    {
+      "organization": "Cinsel Şiddetle Mücadele Derneği",
+      "phone": [
+        "(0542) 585 39 90"
+      ],
+      "email": "info@cinselsiddetlemucadele.org",
+      "website": "www.cinselsiddetlemucadele.org"
+    },
+    {
+      "organization": "Kadının İnsan Hakları Derneği",
+      "phone": [
+        "(0212) 251 00 29"
+      ],
+      "email": "infokih@wwhr.org",
+      "website": "www.kadinininsanhaklari.org"
+    },
+    {
+      "organization": "Kadınlara Hukuki Destek Merkezi Derneği (KAHDEM)",
+      "phone": [],
+      "email": "kahdem@gmail.com",
+      "website": "www.kahdem.org.tr"
+    },
+    {
+      "organization": "Kadınlarla Dayanışma Vakfı (KADAV)",
+      "phone": [
+        "(0212) 251 58 50"
+      ],
+      "email": "info@kadavist.org",
+      "website": "www.kadav-ist.org"
+    },
+    {
+      "organization": "Mor Çatı Kadın Sığınağı Vakfı",
+      "phone": [
+        "(0212) 292 52 31",
+        "(0212) 292 52 32"
+      ],
+      "email": "morcati@morcati.org.tr",
+      "website": "www.morcati.org.tr"
+    },
+    {
+      "organization": "Sosyal Politikalar, Cinsiyet Kimliği ve Cinsel Yönelim Çalışmaları Derneği (SPoD) LGBT+ Danışmanlık Hattı",
+      "phone": [
+        "(0850) 888 54 28"
+      ],
+      "email": "",
+      "website": ""
+    }
+  ],
+  "İzmir": [
+    {
+      "organization": "İzmir Kadın Dayanışma Derneği",
+      "phone": [
+        "(0553) 938 02 88"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "İzmir Büyükşehir Belediyesi Kadın Danışmanlık Merkezi ve Kadın Sığınma Evi",
+      "phone": [
+        "(0232) 293 42 93"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Bayraklı Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 367 73 88"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Bergama Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 632 80 46"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Bornova Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(232) 999 29 29"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Buca Belediyesi Özgécan Aslan Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 216 21 46"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Çiğli Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 329 07 34"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Çiğli Evka 2 Kadın Kültür Derneği (ÇEKEV)",
+      "phone": [
+        "(0232) 370 23 07"
+      ],
+      "email": "cekevizmir@yahoo.com",
+      "website": ""
+    },
+    {
+      "organization": "Dikili Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 671 74 22"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Foça Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 812 40 42"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Gaziemir Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0549) 793 04 53",
+        "(0232) 999 02 51"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Karabağlar Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 414 81 14"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Karşıyaka Belediyesi Alaybey Mahalle Merkezi",
+      "phone": [
+        "(0232) 364 53 10"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Karşıyaka Belediyesi Bostanlı Mahalle Merkezi",
+      "phone": [
+        "(0232) 330 58 18"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Karşıyaka Belediyesi Nergiz Mahalle Merkezi",
+      "phone": [
+        "(0232) 368 88 03"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Karşıyaka Belediyesi Yalı Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 362 21 81"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Karşıyaka Belediyesi Mustafa Kemal Mahalle Merkezi",
+      "phone": [
+        "(0232) 370 70 07"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Karşıyaka Belediyesi İnönü Mahalle Merkezi",
+      "phone": [
+        "(0232) 361 41 45"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Karşıyaka Belediyesi İmbatlı Mahalle Merkezi",
+      "phone": [
+        "(0232) 366 60 62"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Konak Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 425 35 01"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Kemalpaşa Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 878 12 22"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Narlıdere Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 239 73 00"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Ödemiş Belediyesi Kadın Sığınma Evi",
+      "phone": [
+        "(0232) 544 36 33"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Seferihisar Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 444 77 43"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Selçuk Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 892 73 26"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Tire Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 500 12 07"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Urla Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0232) 754 12 68"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Urla Kadın Dayanışma Derneği",
+      "phone": [],
+      "email": "urlakadindayanisma@gmail.com",
+      "website": ""
+    }
+  ],
+  "Kırıkkale": [
+    {
+      "organization": "Kadın Dayanışma ve Destekleme Derneği",
+      "phone": [
+        "(0318) 357 42 42"
+      ],
+      "email": "kddd_tr@hotmail.com",
+      "website": ""
+    },
+    {
+      "organization": "Kırıkkale Önce Kadın Derneği",
+      "phone": [],
+      "email": "kap-der@hotmail.com",
+      "website": ""
+    }
+  ],
+  "Kocaeli": [
+    {
+      "organization": "Kocaeli Kadın Emeği Association",
+      "phone": [
+        "(0534) 569 38 20"
+      ],
+      "email": "kocaelikadem@gmail.com",
+      "website": ""
+    },
+    {
+      "organization": "Lotus Kadın Dayanışma ve Yaşam Derneği",
+      "phone": [
+        "(0538) 233 55 99",
+        "(0532) 786 10 79"
+      ],
+      "email": "lotuskadindernegi@gmail.com",
+      "website": ""
+    }
+  ],
+  "Konya": [
+    {
+      "organization": "Konya Büyükşehir Belediyesi Kadın Aile Destek Merkezi",
+      "phone": [
+        "(0332) 351 09 95"
+      ],
+      "email": "kadem@konya.bel.tr",
+      "website": ""
+    },
+    {
+      "organization": "Şefkat-Der",
+      "phone": [
+        "(0535) 733 77 13",
+        "(0332) 351 27 65"
+      ],
+      "email": "sefkat-der@mynet.com",
+      "website": ""
+    }
+  ],
+  "Mardin": [
+    {
+      "organization": "Mardin Ortak Kadın İşbirliği Derneği (MOKİD)",
+      "phone": [
+        "(0532) 547 30 07"
+      ],
+      "email": "mokid2010@hotmail.com",
+      "website": ""
+    }
+  ],
+  "Mersin": [
+    {
+      "organization": "Mersin Büyükşehir Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0324) 231 77 20"
+      ],
+      "email": "kadindanismamerkezi@mersin.bel.tr",
+      "website": ""
+    },
+    {
+      "organization": "Mersin Bağımsız Kadın Derneği Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0324) 337 20 21"
+      ],
+      "email": "info@bagimsizkadindernegi.org.tr",
+      "website": ""
+    },
+    {
+      "organization": "Mersin Kadın Emeği Derneği",
+      "phone": [
+        "(0551) 440 63 73"
+      ],
+      "email": "kadinemegi33@gmail.com",
+      "website": ""
+    }
+  ],
+  "Muğla": [
+    {
+      "organization": "Karya Kadın Derneği",
+      "phone": [
+        "(0530) 691 29 87"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Sekibaşı Dayanışma Merkezi",
+      "phone": [
+        "(0252) 212 60 18",
+        "(0536) 877 32 59"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Bodrum Kadın Dayanışma Derneği",
+      "phone": [
+        "(0555) 291 97 67",
+        "(0535) 946 26 52"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Muğla Emek Benim Kadın Derneği",
+      "phone": [
+        "(0536) 877 32 59"
+      ],
+      "email": "mebkad48@gmail.com",
+      "website": ""
+    }
+  ],
+  "Nevşehir": [
+    {
+      "organization": "Kapadokya Kadın Dayanışma Derneği",
+      "phone": [
+        "(0384) 212 34 51"
+      ],
+      "email": "kapadokyakadin@hotmail.com",
+      "website": ""
+    },
+    {
+      "organization": "Nevşehir Belediyesi Kadın Danışmanlık Merkezi",
+      "phone": [
+        "(0384) 213 12 25"
+      ],
+      "email": "kadinnevsehir@gmail.com",
+      "website": ""
+    }
+  ],
+  "Urfa": [
+    {
+      "organization": "Urfa Yaşam Evi Kadın Dayanışma Derneği",
+      "phone": [
+        "(0414) 315 17 25",
+        "(0505) 561 71 36"
+      ],
+      "email": "yasam_evi@hotmail.com",
+      "website": "www.yasamevidernegi.org"
+    }
+  ],
+  "Van": [
+    {
+      "organization": "Yaşam Kadın Çevre Kültür ve İşletme Kooperatifi",
+      "phone": [
+        "(0506) 354 31 91",
+        "(0432) 215 94 33"
+      ],
+      "email": "",
+      "website": ""
+    }
+  ],
+  "Kuzey Kıbrıs": [
+    {
+      "organization": "Feminist Atölye(FEMA)",
+      "phone": [],
+      "email": "info@feministatolye.org",
+      "website": "www.feministatolye.org"
+    },
+    {
+      "organization": "Kadından Yaşama Destek Derneği(KAYAD)",
+      "phone": [
+        "(0392) 227 07 51"
+      ],
+      "email": " info@kayad.net",
+      "website": ""
+    },
+    {
+      "organization": "Mağusa Kadın Merkezi Derneği(MAKAMER)",
+      "phone": [
+        "(0392) 366 02 78"
+      ],
+      "email": "",
+      "website": ""
+    },
+    {
+      "organization": "Sosyal Riskleri Önleme Vakfı",
+      "phone": [
+        "(0392) 228 99 55"
+      ],
+      "email": "sorov1@hotmail.com",
+      "website": ""
+    }
+  ]
+}

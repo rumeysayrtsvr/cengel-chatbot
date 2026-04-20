@@ -1,0 +1,407 @@
+[
+  {
+    "city": "Adana",
+    "phone": ["(0322) 247 08 35", "(0322) 239 99 59"],
+    "address": "Alparslan Türkeş Bulvarı Huzurevleri Mah. 77136. Sok. No: 4 Çukurova, Adana"
+  },
+  {
+    "city": "Adıyaman",
+    "phone": ["(0416) 223 12 62"],
+    "address": "Altınşehir Mahallesi Gölbaşı Karayolu 5. Km'si No: 28 Merkez, Adıyaman"
+  },
+  {
+    "city": "Afyonkarahisar",
+    "phone": ["(0272) 213 17 83"],
+    "address": "Zafer Mah. Kanuni Cad. Müze Arkası No: 15 Merkez, Afyonkarahisar"
+  },
+  {
+    "city": "Ağrı",
+    "phone": ["(0472) 216 00 46", "1136"],
+    "address": "Bahçelievler Mahallesi Kağızman Caddesi Eski Milli Eğitim Müdürlüğü Binası No: 83, Ağrı"
+  },
+  {
+    "city": "Aksaray",
+    "phone": ["(0382) 222 04 34"],
+    "address": "Kılıçaslan Mah. Bediüzzaman Bulv. No: 83 Merkez, Aksaray"
+  },
+  {
+    "city": "Amasya",
+    "phone": ["(0358) 222 00 51"],
+    "address": "55 Evler Mahallesi Mehmet Varinli Cad. No: 119, Amasya"
+  },
+  {
+    "city": "Ankara",
+    "phone": ["(0312) 348 36 86"],
+    "address": "Anafartalar Cad. No: 66 Ulus, Ankara"
+  },
+  {
+    "city": "Antalya",
+    "phone": ["(0242) 227 20 62", "(0242) 244 17 26", "(0242) 227 68 68"],
+    "address": "Kızılsaray Mah. Yener Ulusay Bulvarı 68. Sokak No: 4 Muratpaşa, Antalya"
+  },
+  {
+    "city": "Ardahan",
+    "phone": ["(0478) 211 33 44"],
+    "address": "Karagöl Mahallesi Mareşal Fevzi Çakmak Caddesi No:33 Merkez, Ardahan"
+  },
+  {
+    "city": "Artvin",
+    "phone": ["(0466) 212 95 20"],
+    "address": "Mahallesi Miralay Şükrübey Caddesi No:58 Merkez, Artvin"
+  },
+  {
+    "city": "Aydın",
+    "phone": ["(0256) 214 64 00", "(0256) 214 55 07"],
+    "address": "Zafer Mahallesi 109. Sokak No:10 Efeler, Aydın"
+  },
+  {
+    "city": "Balıkesir",
+    "phone": ["(0266) 221 69 23", "(0266) 221 64 94"],
+    "address": "Altı Eylül İlçesi Bahçelievler Mah. Teknik Lise Cad. No: 121/A, Balıkesir"
+  },
+  {
+    "city": "Bartın",
+    "phone": ["(0378) 227 81 44"],
+    "address": "Demirciler Mah. Ali Gama Sok. No: 47/2 Merkez, Bartın"
+  },
+  {
+    "city": "Batman",
+    "phone": ["(0488) 214 38 14"],
+    "address": "Belde Mah. 3210 Sok. No: 26 Merkez, Batman"
+  },
+  {
+    "city": "Bayburt",
+    "phone": ["(0458) 210 10 40"],
+    "address": "Vali Nihat Üçyıldız Caddesi Tuzcuzade mahallesi No:13 Merkez, Bayburt"
+  },
+  {
+    "city": "Bilecik",
+    "phone": ["(0228) 212 51 91"],
+    "address": "Ertuğrulgazi Mahallesi Ezgi Sokak Özaktaş Kule-3 Apartmanı No:31/A, 31/B Merkez, Bilecik"
+  },
+  {
+    "city": "Bingöl",
+    "phone": ["(0426) 213 83 81"],
+    "address": "Yenişehir Mah. Selahattin Kaya Cad. No: 33 Merkez, Bingöl"
+  },
+  {
+    "city": "Bitlis",
+    "phone": ["(0434) 226 97 78"],
+    "address": "8 Ağustos Mah. 411. Sok. No:1 Merkez, Bitlis"
+  },
+  {
+    "city": "Bolu",
+    "phone": ["(0374) 270 50 30"],
+    "address": "Kültür Mah. Şehitler Cad. No: 61, Bolu"
+  },
+  {
+    "city": "Burdur",
+    "phone": [],
+    "address": ""
+  },
+  {
+    "city": "Bursa",
+    "phone": ["(0224) 223 03 68"],
+    "address": "Yahşibey Mah. Kayabaşı Sok. No:7 Osmangazi, Bursa"
+  },
+  {
+    "city": "Çanakkale",
+    "phone": ["(0286) 218 09 82", "(0286) 218 07 05"],
+    "address": "Barbaros Mahallesi Atatürk Caddesi No: 209/5, Çanakkale"
+  },
+  {
+    "city": "Çankırı",
+    "phone": ["(0376) 213 26 89"],
+    "address": "İl Müdürlüğü Cumhuriyet Mahallesi Namık Kemal Parıltı Caddesi No:22 Kat:2 Merkez, Çankırı"
+  },
+  {
+    "city": "Çorum",
+    "phone": ["(0364) 777 00 87"],
+    "address": "Çepni Mahallesi İnönü Cad. No:28, Çorum"
+  },
+  {
+    "city": "Denizli",
+    "phone": ["(0258) 266 41 66", "(0258) 266 41 55"],
+    "address": "Kervansaray Mah. Barbaros Cad. No: 145, Denizli"
+  },
+  {
+    "city": "Diyarbakır",
+    "phone": ["(0412) 257 21 50", "(0412) 257 18 90"],
+    "address": "Şehitlik Mah. Fabrika Cad. No: 7/3-2 Yenişehir, Diyarbakır"
+  },
+  {
+    "city": "Düzce",
+    "phone": ["(0380) 524 69 96"],
+    "address": "Uzunmustafa Mahallesi Nezih Tütüncüoğlu Caddesi No:15 Merkez, Düzce"
+  },
+  {
+    "city": "Edirne",
+    "phone": ["(0284) 214 34 40"],
+    "address": "Şükrüpaşa Mah. Turan Dursun Cad. No:7 Merkez, Edirne"
+  },
+  {
+    "city": "Elazığ",
+    "phone": ["(0424) 233 67 51"],
+    "address": "Cumhuriyet Mah. Fatih Ahmet Baba Bulvarı No: 96 Merkez, Elazığ"
+  },
+  {
+    "city": "Erzincan",
+    "phone": ["(0446) 226 60 68"],
+    "address": "Fatih Mah. Hacı Bektaşi Veli Cad. No: 6, Erzincan"
+  },
+  {
+    "city": "Erzurum",
+    "phone": ["(0442) 215 14 00", "(0442) 215 13 00"],
+    "address": "Rabiana Mah. Atatürk Lisesi Cad. Aile ve Sosyal Politikalar İl Müdürlüğü Sitesi No:1/2 Yakutiye, Erzurum"
+  },
+  {
+    "city": "Eskişehir",
+    "phone": ["(0222) 237 80 48", "(0222) 237 72 24"],
+    "address": "Huzur Mah. Yıldızlar Sok. No: 44/1 Odunpazarı, Eskişehir"
+  },
+  {
+    "city": "Gaziantep",
+    "phone": ["(0342) 220 78 01", "(0342) 220 71 10"],
+    "address": "Karagöz Mahallesi Türkocağı Sokak No:5/B Şahinbey, Gaziantep"
+  },
+  {
+    "city": "Giresun",
+    "phone": ["(0454) 314 41 42", "(0454) 314 41 44"],
+    "address": "İhsaniye Mahallesi Fatih Caddesi No:89 Kat:1 ve 4, Giresun"
+  },
+  {
+    "city": "Gümüşhane",
+    "phone": ["(0456) 213 19 10"],
+    "address": "Özcan Mahallesi Kalederesi Küme Evleri Mevkii No:2, Gümüşhane"
+  },
+  {
+    "city": "Hakkari",
+    "phone": ["(0438) 211 99 19"],
+    "address": "Dağgöl Mah. Pegan Cad. Ali Aydın Apt. No:6/12 Merkez, Hakkari"
+  },
+  {
+    "city": "Hatay",
+    "phone": ["(0326) 216 61 33"],
+    "address": "Akevler Mah. Ayşe Fitnat Hanım Cd. No.33/2 Antakya, Hatay"
+  },
+  {
+    "city": "Iğdır",
+    "phone": ["(0476) 227 15 02"],
+    "address": "Emek Mahallesi Sema Yunt Caddesi No:1 Merkez, Iğdır"
+  },
+  {
+    "city": "Isparta",
+    "phone": ["(0246) 223 49 00"],
+    "address": "Piri Mehmet Mah. 107. Cad. No:21/A Merkez, Isparta"
+  },
+  {
+    "city": "İstanbul",
+    "phone": ["(0212) 465 21 96", "(0212) 465 21 97", "(0549) 806 79 48"],
+    "address": "Yeşilköy Mah. Halkalı Cad. No: 30 Bakırköy, İstanbul"
+  },
+  {
+    "city": "İzmir",
+    "phone": ["(0232) 363 33 41"],
+    "address": "Soğukkuyu Mah. 1847/15 Sok. No: 11 Bayraklı, İzmir"
+  },
+  {
+    "city": "Kahramanmaraş",
+    "phone": ["(0344) 215 16 26", "(0344) 215 16 10"],
+    "address": "Mimar Sinan Mahallesi Alparslan Türkeş Bulvarı No:78 Onikişubat, Kahramanmaraş"
+  },
+  {
+    "city": "Karabük",
+    "phone": ["(0370) 412 29 04"],
+    "address": "İl Müdürlüğü Yeşil Mahallesi Taşkent Caddesi No:3 Merkez, Karabük"
+  },
+  {
+    "city": "Karaman",
+    "phone": ["(0338) 213 75 16", "(0338) 212 00 22"],
+    "address": "Ziya Gökalp Mah. Ahmet Yesevi Cad. No: 46 Merkez, Karaman"
+  },
+  {
+    "city": "Kars",
+    "phone": ["(0474) 214 14 75", "(0474) 214 14 74"],
+    "address": "Orta Kapı Mah. Resul Yıldız Cad. Kat:2 No:5, Kars"
+  },
+  {
+    "city": "Kastamonu",
+    "phone": ["(0366) 214 92 17", "(0366) 214 92 18"],
+    "address": "Saraçlar Mahallesi. Sanat Okulu Caddesi No:49 Merkez, Kastamonu"
+  },
+  {
+    "city": "Kayseri",
+    "phone": ["(0352) 222 29 49", "(0352) 222 29 50"],
+    "address": "Fatih Mahallesi Oğuz Caddesi No: 27 Kocasinan, Kayseri"
+  },
+  {
+    "city": "Kırıkkale",
+    "phone": ["(0318) 224 07 19"],
+    "address": "Yeni Mah. Sağlık Cad. No: 52 Merkez, Kırıkkale"
+  },
+  {
+    "city": "Kırklareli",
+    "phone": ["(0288) 212 18 39", "(0288) 212 39 50"],
+    "address": "Demirtaş Mahallesi Yayla Caddesi No:9 Merkez, Kırklareli"
+  },
+  {
+    "city": "Kırşehir",
+    "phone": ["(0386) 213 40 77"],
+    "address": ""
+  },
+  {
+    "city": "Kilis",
+    "phone": ["(0348) 813 11 24"],
+    "address": "İsmet Paşa Mahallesi Ali Metin Dirimtekin Caddesi No:48 Merkez, Kilis"
+  },
+  {
+    "city": "Kocaeli",
+    "phone": ["(0262) 321 02 06"],
+    "address": "Kozluk Mah. Ruşen Hakkı Cad. Dut Sokak No: 13 İzmit, Kocaeli"
+  },
+  {
+    "city": "Konya",
+    "phone": ["(0332) 321 01 83", "(0332) 322 01 83"],
+    "address": "Pirebi Mahallesi Larende Caddesi No: 13 Meram, Konya"
+  },
+  {
+    "city": "Kütahya",
+    "phone": ["(0274) 333 24 57"],
+    "address": "Fatih Mah. Fevzi Çakmak Cad. No: 1/A Merkez, Kütahya"
+  },
+  {
+    "city": "Malatya",
+    "phone": ["(0422) 212 32 25", "(0422) 212 32 26"],
+    "address": "Özalper Mahallesi Kardeşlik Sokak. No:33 Yeşilyurt, Malatya"
+  },
+  {
+    "city": "Manisa",
+    "phone": ["(0236) 232 46 84"],
+    "address": "Tevfikiye Mah. 3316 Sok. No: 15 Yunusemre, Manisa"
+  },
+  {
+    "city": "Mardin",
+    "phone": ["(0482) 213 33 83", "(0482) 213 72 09"],
+    "address": "Yenişehir Mahallesi Kardelen Sokak No:8/B Artuklu, Mardin"
+  },
+  {
+    "city": "Mersin",
+    "phone": ["(0324) 328 66 35", "(0324) 327 18 40"],
+    "address": "Gazi Mah. 1323 Sok. No: 5 Yenişehir, Mersin"
+  },
+  {
+    "city": "Muğla",
+    "phone": ["(0252) 212 11 50"],
+    "address": "Emirbeyazıt Mah. Dr. Baki Ünlü Cad. No: 7/1 2. Kat Menteşe, Muğla"
+  },
+  {
+    "city": "Muş",
+    "phone": ["(0436) 216 28 07"],
+    "address": "15 Temmuz Milli İrade Mahallesi Millet Caddesi No:20 Zemin Kat Merkez, Muş"
+  },
+  {
+    "city": "Nevşehir",
+    "phone": ["(0384) 213 38 21", "(0384) 215 20 59"],
+    "address": "350 Evler Mahallesi Ali Dirikoç Bulvarı No:1/3 Merkez, Nevşehir"
+  },
+  {
+    "city": "Niğde",
+    "phone": ["(0388) 232 16 22"],
+    "address": "Nar Mahallesi Osmanlı Sokak No:1 Merkez, Niğde"
+  },
+  {
+    "city": "Ordu",
+    "phone": ["(0452) 233 33 27", "(0452) 233 93 22"],
+    "address": "Akyazı Mahallesi 795. Sokak No:32 Altınordu, Ordu"
+  },
+  {
+    "city": "Osmaniye",
+    "phone": ["(0328) 802 07 74", "(0328) 802 07 76"],
+    "address": "Fakı uşağı Mahallesi 45038. Sokak. No: 5 (Yeni Vali Konağı Yakını) Merkez, Osmaniye"
+  },
+  {
+    "city": "Rize",
+    "phone": ["(0464) 216 00 12"],
+    "address": "Paşakuyu Mahallesi Zübeydehanım Caddesi No:3 Giriş Kat Merkez, Rize"
+  },
+  {
+    "city": "Sakarya",
+    "phone": ["(0264) 270 10 35"],
+    "address": "Sakarya Mah. İnönü Cad. Hamam Sok. No: 1 Adapazarı, Sakarya"
+  },
+  {
+    "city": "Samsun",
+    "phone": ["(0362) 431 11 87", "(0362) 431 11 97"],
+    "address": "Ulugazi Mah. Şifa Yurdu Sok. No: 10 İlkadım, Samsun"
+  },
+  {
+    "city": "Siirt",
+    "phone": ["(0484) 223 53 56"],
+    "address": "Yeni Mahalle Hami Efendi Caddesi No: 33 Merkez, Siirt (İl Müdürlüğü)"
+  },
+  {
+    "city": "Sinop",
+    "phone": ["(0368) 261 96 66"],
+    "address": "Gelincik Mah. Zübeyde Hanım Cad Kat:2 No:4, Sinop"
+  },
+  {
+    "city": "Sivas",
+    "phone": ["(0346) 225 40 14"],
+    "address": "Kılavuz Mahallesi 42/12 Sokak No:12, Sivas"
+  },
+  {
+    "city": "Şanlıurfa",
+    "phone": ["(0414) 313 56 31"],
+    "address": "Ahmet Yesevi Mah. 9821. Sok. No: 135/1 Haliliye, Şanlıurfa"
+  },
+  {
+    "city": "Şırnak",
+    "phone": ["(0486) 216 29 83"],
+    "address": "İl Müdürlüğü – Vakıfkent Mahallesi Şehit Mehmet Esin Caddesi No/32, Şırnak"
+  },
+  {
+    "city": "Tekirdağ",
+    "phone": ["(0282) 261 12 88"],
+    "address": "Gündoğdu Turgut Mah. Şehit Yüzbaşı Mayadağlı Cad. No: 38 Süleymanpaşa, Tekirdağ"
+  },
+  {
+    "city": "Tokat",
+    "phone": ["(0356) 214 03 01"],
+    "address": "İl Müdürlüğü – Hızarhane Cad. SHÇEK İş Hanı No:4 Merkez, Tokat"
+  },
+  {
+    "city": "Trabzon",
+    "phone": ["(0462) 231 40 12"],
+    "address": "Soğuksu Mah. Huzur Sokak No: 6 Ortahisar, Trabzon"
+  },
+  {
+    "city": "Tunceli",
+    "phone": ["(0428) 212 12 77"],
+    "address": "Atatürk Mahallesi 116. Cadde. 9/3-4 Merkez, Tunceli"
+  },
+  {
+    "city": "Uşak",
+    "phone": ["(0276) 223 98 27"],
+    "address": "Atatürk Mahallesi Muhsin Yazıcıoğlu Caddesi No:48 Merkez, Uşak"
+  },
+  {
+    "city": "Van",
+    "phone": ["(0432) 216 16 23", "(0432) 216 16 73"],
+    "address": "Şerefiye Mahallesi Cumhuriyet Caddesi Hükümet Konağı C blok Kat:3, Van"
+  },
+  {
+    "city": "Yalova",
+    "phone": ["(0226) 811 57 77"],
+    "address": "Kazım Karabekir Mah. Fulya Sok. No: 8 Merkez, Yalova"
+  },
+  {
+    "city": "Yozgat",
+    "phone": ["(0354) 212 13 47", "(0354) 212 10 47"],
+    "address": "Yozgat Yeni Valilik Binası Giriş Kat Merkez, Yozgat"
+  },
+  {
+    "city": "Zonguldak",
+    "phone": ["(0372) 222 12 14", "(0372) 222 12 01"],
+    "address": "Çınartepe Mahallesi Bülent Ecevit Caddesi No:98 Merkez, Zonguldak"
+  }
+]
